@@ -1,0 +1,30 @@
+
+.InfoBox {
+    padding: 20px;
+    background: linear-gradient(135deg, #2196f3 0%, #9c27b0 100%);
+    border-radius: 16px;
+    box-shadow: 0 6px 32px 0 rgba(60, 60, 120, 0.18);
+    text-align: center;
+    color: #fff;
+    border: 1.5px solid #fff3;
+    animation: cardFadeIn 1.2s cubic-bezier(0.4,0,0.2,1);
+    transition: box-shadow 0.4s, transform 0.4s;
+}
+.InfoBox:hover {
+    box-shadow: 0 12px 40px 0 rgba(60, 60, 120, 0.28);
+    transform: translateY(-6px) scale(1.03);
+}
+
+@keyframes cardFadeIn {
+    0% { opacity: 0; transform: translateY(40px) scale(0.95); }
+    100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+#card-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    /* For smooth card entrance */
+    animation: cardFadeIn 1.2s cubic-bezier(0.4,0,0.2,1);
+}
